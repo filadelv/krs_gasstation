@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gasstations>
+    <gasstation id="1">
+        <colshape x="1935.5" y="-1780" z="12.5" sx="12" sy="15" sz="5" />
+
+        <distributors>
+            <distributor id="fuel1">
+                <lineStart x="1942" y="-1767.3" z="15.4" />
+                <marker x="1943" y="-1767.3" z="12.5" />
+            </distributor>
+            <distributor id="fuel2">
+                <lineStart x="1942" y="-1771.3" z="15.4" />
+                <marker x="1943" y="-1771.3" z="12.5" />
+            </distributor>
+        </distributors>
+    </gasstation>
+</gasstations>

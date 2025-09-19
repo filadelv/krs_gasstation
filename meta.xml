@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<meta>
+
+    <info 
+        author="Kristoffer" 
+        name="krs_gassttion" 
+        type="script" 
+        version="1.0" />
+
+    <!-- === Data Files === -->
+    <file src="data/gasstations.xml" download="true"/>
+    <file src="data/vehicle_fuel_offsets.xml" download="true"/>
+
+    <!-- === Assets: Images === -->
+    <file src="assets/img/arrow_down.png" download="true"/>
+    <file src="assets/img/note_station.png" download="true"/>
+    <file src="assets/img/note_fuelgun.png" download="true"/>
+
+    <!-- === Assets: Models === -->
+    <file src="assets/models/Model.dff" download="true"/>
+    <file src="assets/models/Model.txd" download="true"/>
+
+    <!-- === Scripts === -->
+    <script src="client/main.lua" type="client" />
+    <script src="server/main.lua" type="server" />
+
+</meta>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vehicleOffsets>
+    <vehicle model="411">
+        <offset x="1.05" y="-2.1" z="0.1" />
+    </vehicle>
+
+    <vehicle model="602">
+        <offset x="1.05" y="-2.1" z="0.1" />
+    </vehicle>
+
+    <!-- example generic car -->
+    <vehicle model="400">
+        <offset x="0.5" y="-1.2" z="0.4" />
+    </vehicle>
+</vehicleOffsets>
